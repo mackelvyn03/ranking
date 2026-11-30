@@ -1,6 +1,6 @@
 {
   "fonte": "SunHub · painel (Kelvyn) Black 2026 - Ranking automático",
-  "lidoEm": "2026-11-27T19:15:10.765Z",
+  "lidoEm": "2026-11-30T20:15:52.475Z",
   "graficos": {
     "Black 2026 - Resultado por consultor (R$)": {
       "vazio": false,
@@ -14,8 +14,8 @@
         },
         {
           "consultor": "Kelvyn Gustavo",
-          "Em aberto (R$)": 139734.09,
-          "Parados (R$)": 139734.09,
+          "Em aberto (R$)": 159358.17,
+          "Parados (R$)": 159358.17,
           "Perdidos (R$)": 9652.19,
           "Fechados (R$)": 10800
         },
@@ -50,7 +50,7 @@
         },
         {
           "etapa": "Negociação/Fechamento",
-          "valor": 12951.17
+          "valor": 32575.25
         }
       ],
       "ok": true
@@ -122,7 +122,7 @@
         },
         {
           "consultor": "Kelvyn Gustavo",
-          "Propostas montadas": 12
+          "Propostas montadas": 14
         },
         {
           "consultor": "William Dias",
@@ -130,7 +130,7 @@
         },
         {
           "consultor": "Wilson",
-          "Propostas montadas": 13
+          "Propostas montadas": 18
         }
       ],
       "ok": true
@@ -165,7 +165,7 @@
         {
           "consultor": "Kelvyn Gustavo",
           "Propostas perdidas (kWp)": 168.89,
-          "Propostas em aberto(kWp)": 31.62,
+          "Propostas em aberto(kWp)": 46.5,
           "Propostas ganhas(kWp)": 4.34
         },
         {
