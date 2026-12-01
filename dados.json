@@ -1,21 +1,35 @@
 {
-  "fonte": "SunHub · painel (Kelvyn) Natal 2026 - Ranking automático",
-  "lidoEm": "2026-12-01T18:51:16.242Z",
+  "fonte": "SunHub · painel (Kelvyn) Black 2026 - Ranking automático",
+  "lidoEm": "2026-12-01T20:15:01.616Z",
   "graficos": {
-    "Natal 2026 - Resultado por consultor (R$)": {
+    "Black 2026 - Resultado por consultor (R$)": {
       "vazio": false,
       "linhas": [
         {
           "consultor": "Carlos Bispo",
+          "Em aberto (R$)": 1107756.15,
+          "Parados (R$)": 1107756.15,
+          "Perdidos (R$)": 20070.88,
+          "Fechados (R$)": 117913.49
+        },
+        {
+          "consultor": "Kelvyn Gustavo",
+          "Em aberto (R$)": 159358.17,
+          "Parados (R$)": 159358.17,
+          "Perdidos (R$)": 9652.19,
+          "Fechados (R$)": 10800
+        },
+        {
+          "consultor": "Junior",
           "Em aberto (R$)": 0,
           "Parados (R$)": 0,
           "Perdidos (R$)": 0,
-          "Fechados (R$)": 16500
+          "Fechados (R$)": 17514.79
         }
       ],
       "ok": true
     },
-    "Natal 2026 - Funil de venda solar em aberto (R$)": {
+    "Black 2026 - Funil de venda solar em aberto (R$)": {
       "vazio": false,
       "etapas": [
         {
@@ -41,20 +55,136 @@
       ],
       "ok": true
     },
-    "Natal 2026 - Geração compartilhada por consultor (kWh)": {
-      "vazio": true,
-      "ok": true
-    },
-    "Natal 2026 - O&M": {
-      "vazio": true,
-      "ok": true
-    },
-    "Natal 2026 - Propostas por consultor": {
+    "Black 2026 - Geração compartilhada por consultor (kWh)": {
       "vazio": false,
       "linhas": [
         {
           "consultor": "Carlos Bispo",
-          "Propostas montadas": 1
+          "Em aberto (kWh)": 3750,
+          "Parados (kWh)": 3400,
+          "Perdidos (kWh)": 640,
+          "Fechados (kWh)": 330
+        },
+        {
+          "consultor": "Kelvyn Gustavo",
+          "Em aberto (kWh)": 800,
+          "Parados (kWh)": 800,
+          "Perdidos (kWh)": 0,
+          "Fechados (kWh)": 5000
+        },
+        {
+          "consultor": "William Dias",
+          "Em aberto (kWh)": 630,
+          "Parados (kWh)": 630,
+          "Perdidos (kWh)": 0,
+          "Fechados (kWh)": 0
+        }
+      ],
+      "ok": true
+    },
+    "Black 2026 - O&M": {
+      "vazio": false,
+      "linhas": [
+        {
+          "consultor": "Carlos Bispo",
+          "Em aberto (kWh)": 5640.98,
+          "Parados (kWh)": 5640.98,
+          "Perdidos (kWh)": 0,
+          "Fechados (kWh)": 0
+        },
+        {
+          "consultor": "Junior",
+          "Em aberto (kWh)": 10878.97,
+          "Parados (kWh)": 0,
+          "Perdidos (kWh)": 0,
+          "Fechados (kWh)": 2168.5
+        },
+        {
+          "consultor": "Wilson",
+          "Em aberto (kWh)": 5976,
+          "Parados (kWh)": 5976,
+          "Perdidos (kWh)": 0,
+          "Fechados (kWh)": 0
+        }
+      ],
+      "ok": true
+    },
+    "Black 2026 - Propostas por consultor": {
+      "vazio": false,
+      "linhas": [
+        {
+          "consultor": "Carlos Bispo",
+          "Propostas montadas": 24
+        },
+        {
+          "consultor": "Junior",
+          "Propostas montadas": 7
+        },
+        {
+          "consultor": "Kelvyn Gustavo",
+          "Propostas montadas": 14
+        },
+        {
+          "consultor": "William Dias",
+          "Propostas montadas": 2
+        },
+        {
+          "consultor": "Wilson",
+          "Propostas montadas": 18
+        }
+      ],
+      "ok": true
+    },
+    "Black 2026 - Sistema Solar (kWp)": {
+      "vazio": false,
+      "linhas": [
+        {
+          "consultor": "ALINE ARAUJO DEBEUS",
+          "Propostas perdidas (kWp)": 5748.94,
+          "Propostas em aberto(kWp)": 0,
+          "Propostas ganhas(kWp)": 0
+        },
+        {
+          "consultor": "Carlos Bispo",
+          "Propostas perdidas (kWp)": 341.13,
+          "Propostas em aberto(kWp)": 413.54,
+          "Propostas ganhas(kWp)": 59.52
+        },
+        {
+          "consultor": "José Carlos (CHIMBAS)",
+          "Propostas perdidas (kWp)": 2.55,
+          "Propostas em aberto(kWp)": 0,
+          "Propostas ganhas(kWp)": 0
+        },
+        {
+          "consultor": "Junior",
+          "Propostas perdidas (kWp)": 98.05,
+          "Propostas em aberto(kWp)": 0,
+          "Propostas ganhas(kWp)": 4.83
+        },
+        {
+          "consultor": "Kelvyn Gustavo",
+          "Propostas perdidas (kWp)": 168.89,
+          "Propostas em aberto(kWp)": 46.5,
+          "Propostas ganhas(kWp)": 4.34
+        },
+        {
+          "consultor": "Marcos Buganame",
+          "Propostas perdidas (kWp)": 928.02,
+          "Propostas em aberto(kWp)": 0,
+          "Propostas ganhas(kWp)": 0
+        },
+        {
+          "consultor": "Mateus G",
+          "Propostas perdidas (kWp)": 31.68,
+          "Propostas em aberto(kWp)": 0,
+          "Propostas ganhas(kWp)": 0
+        },
+        {
+          "consultor": "Wilson",
+          "Propostas perdidas (kWp)": 5299.52,
+          "Propostas em aberto(kWp)": 0,
+          "Propostas ganhas(kWp)": 0
         }
       ],
       "ok": true
