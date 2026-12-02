@@ -1,6 +1,6 @@
 {
   "fonte": "SunHub · painel (Kelvyn) Black 2026 - Ranking automático",
-  "lidoEm": "2026-12-01T22:15:22.239Z",
+  "lidoEm": "2026-12-02T00:11:05.137Z",
   "graficos": {
     "Black 2026 - Resultado por consultor (R$)": {
       "vazio": false,
@@ -38,7 +38,7 @@
         },
         {
           "etapa": "Proposta",
-          "valor": 1397949.72
+          "valor": 1410900.89
         },
         {
           "etapa": "Cotação financiamento",
@@ -114,7 +114,7 @@
       "linhas": [
         {
           "consultor": "Carlos Bispo",
-          "Propostas montadas": 24
+          "Propostas montadas": 25
         },
         {
           "consultor": "Junior",
@@ -182,7 +182,7 @@
         },
         {
           "consultor": "Wilson",
-          "Propostas perdidas (kWp)": 5299.52,
+          "Propostas perdidas (kWp)": 0,
           "Propostas em aberto(kWp)": 0,
           "Propostas ganhas(kWp)": 0
         }
