@@ -3,7 +3,7 @@
   "descricao": "Valor fechado em solar e O&M nos negócios Natal26 do SunHub, desde 01/12",
   "inicio": "2026-12-01",
   "fim": "2026-12-31",
-  "metaSolar": 1000000,
+  "metaSolar": 600000,
   "metaMWh": 100,
   "consultores": [
     "Kelvyn",
