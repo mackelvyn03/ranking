@@ -1,14 +1,14 @@
 {
   "fonte": "SunHub · painel (Kelvyn) Natal 2026 - Ranking automático · marcador Natal26",
-  "lidoEm": "2026-12-03T13:14:58.000Z",
+  "lidoEm": "2026-12-04T12:48:20.467Z",
   "graficos": {
     "Natal 2026 - Resultado por consultor (R$)": {
       "vazio": false,
       "linhas": [
         {
           "consultor": "Carlos Bispo",
-          "Em aberto (R$)": 12951.17,
-          "Parados (R$)": 12951.17,
+          "Em aberto (R$)": 37396.38,
+          "Parados (R$)": 37396.38,
           "Perdidos (R$)": 0,
           "Fechados (R$)": 16500
         }
@@ -20,7 +20,7 @@
       "etapas": [
         {
           "etapa": "Proposta",
-          "valor": 12951.17
+          "valor": 37396.38
         }
       ],
       "ok": true
@@ -30,7 +30,16 @@
       "ok": true
     },
     "Natal 2026 - O&M": {
-      "vazio": true,
+      "vazio": false,
+      "linhas": [
+        {
+          "consultor": "Junior",
+          "Em aberto (kWh)": 11966.84,
+          "Parados (kWh)": 11966.84,
+          "Perdidos (kWh)": 0,
+          "Fechados (kWh)": 0
+        }
+      ],
       "ok": true
     }
   }
