@@ -1,6 +1,6 @@
 {
   "fonte": "SunHub · painel (Kelvyn) Natal 2026 - Ranking automático · marcador Natal26",
-  "lidoEm": "2026-12-04T12:48:20.467Z",
+  "lidoEm": "2026-12-04T16:54:27.990Z",
   "graficos": {
     "Natal 2026 - Resultado por consultor (R$)": {
       "vazio": false,
@@ -11,6 +11,13 @@
           "Parados (R$)": 37396.38,
           "Perdidos (R$)": 0,
           "Fechados (R$)": 16500
+        },
+        {
+          "consultor": "Rodrigo Almeida",
+          "Em aberto (R$)": 24445.21,
+          "Parados (R$)": 24445.21,
+          "Perdidos (R$)": 0,
+          "Fechados (R$)": 0
         }
       ],
       "ok": true
@@ -21,6 +28,10 @@
         {
           "etapa": "Proposta",
           "valor": 37396.38
+        },
+        {
+          "etapa": "Cotação financiamento",
+          "valor": 24445.21
         }
       ],
       "ok": true
