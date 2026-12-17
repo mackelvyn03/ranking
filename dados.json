@@ -1,21 +1,21 @@
 {
   "fonte": "SunHub · painel (Kelvyn) Natal 2026 - Ranking automático · marcador Natal26",
-  "lidoEm": "2026-12-09T17:53:32.299Z",
+  "lidoEm": "2026-12-17T10:41:47.200Z",
   "graficos": {
     "Natal 2026 - Resultado por consultor (R$)": {
       "vazio": false,
       "linhas": [
         {
           "consultor": "Carlos Bispo",
-          "Em aberto (R$)": 49234.29,
-          "Parados (R$)": 37396.38,
+          "Em aberto (R$)": 129763,
+          "Parados (R$)": 129763,
           "Perdidos (R$)": 0,
           "Fechados (R$)": 16500
         },
         {
           "consultor": "Rodrigo Almeida",
-          "Em aberto (R$)": 24445.21,
-          "Parados (R$)": 24445.21,
+          "Em aberto (R$)": 90518.22,
+          "Parados (R$)": 90518.22,
           "Perdidos (R$)": 0,
           "Fechados (R$)": 12303.61
         }
@@ -27,11 +27,11 @@
       "etapas": [
         {
           "etapa": "Proposta",
-          "valor": 49234.29
+          "valor": 171900.65
         },
         {
           "etapa": "Cotação financiamento",
-          "valor": 24445.21
+          "valor": 48380.57
         }
       ],
       "ok": true
@@ -41,10 +41,17 @@
       "linhas": [
         {
           "consultor": "Junior",
-          "Em aberto (kWh)": 2036,
+          "Em aberto (kWh)": 0,
+          "Parados (kWh)": 0,
+          "Perdidos (kWh)": 2036,
+          "Fechados (kWh)": 0
+        },
+        {
+          "consultor": "Kelvyn Gustavo",
+          "Em aberto (kWh)": 0,
           "Parados (kWh)": 0,
           "Perdidos (kWh)": 0,
-          "Fechados (kWh)": 0
+          "Fechados (kWh)": 350
         }
       ],
       "ok": true
@@ -53,11 +60,18 @@
       "vazio": false,
       "linhas": [
         {
-          "consultor": "Junior",
-          "Em aberto (kWh)": 11966.84,
-          "Parados (kWh)": 11966.84,
+          "consultor": "Rodrigo Almeida",
+          "Em aberto (kWh)": 7711.2,
+          "Parados (kWh)": 0,
           "Perdidos (kWh)": 0,
           "Fechados (kWh)": 0
+        },
+        {
+          "consultor": "Junior",
+          "Em aberto (kWh)": 0,
+          "Parados (kWh)": 0,
+          "Perdidos (kWh)": 0,
+          "Fechados (kWh)": 11966.84
         }
       ],
       "ok": true
